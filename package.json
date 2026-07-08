@@ -1,0 +1,22 @@
+{
+  "name": "model-gateway-chat",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "pnpm --filter @model-gateway-chat/shared build && pnpm --parallel --filter api --filter web dev",
+    "dev:api": "pnpm --filter @model-gateway-chat/shared build && pnpm --filter api dev",
+    "dev:web": "pnpm --filter @model-gateway-chat/shared build && pnpm --filter web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "vouch:check": "vouch check"
+  },
+  "devDependencies": {
+    "@types/node": "26.1.1",
+    "@vouchjs/vouch": "0.5.0",
+    "typescript": "6.0.3",
+    "vitest": "4.1.10"
+  }
+}

@@ -1,0 +1,17 @@
+import { serve } from "@hono/node-server";
+import { createApp } from "./app";
+import { loadLocalEnv } from "./env";
+
+loadLocalEnv();
+
+const port = Number(process.env.API_PORT ?? 8787);
+
+serve(
+  {
+    fetch: createApp().fetch,
+    port
+  },
+  (info) => {
+    console.log(`API listening on http://localhost:${info.port}`);
+  }
+);

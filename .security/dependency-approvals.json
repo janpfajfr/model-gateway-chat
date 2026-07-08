@@ -1,0 +1,708 @@
+{
+  "version": 2,
+  "entries": {
+    "@ai-sdk/openai@1.3.24": {
+      "name": "@ai-sdk/openai",
+      "version": "1.3.24",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 8014.292681944445,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "@ai-sdk/openai@4.0.8": {
+      "name": "@ai-sdk/openai",
+      "version": "4.0.8",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "medium",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 55.97416138888889,
+        "installScripts": false,
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/vercel/ai",
+          "workflow": ".github/workflows/release.yml@refs/heads/main",
+          "sourceCommit": "a9953d2f4938373d873d5ba24c6ce3bf6b1f6732"
+        },
+        "advisories": []
+      }
+    },
+    "@hono/node-server@1.19.6": {
+      "name": "@hono/node-server",
+      "version": "1.19.6",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 5999.701932777778,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": [
+          {
+            "id": "1114170",
+            "severity": "high"
+          },
+          {
+            "id": "1116281",
+            "severity": "moderate"
+          }
+        ]
+      }
+    },
+    "@hono/node-server@2.0.8": {
+      "name": "@hono/node-server",
+      "version": "2.0.8",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "medium",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 138.18636444444445,
+        "installScripts": false,
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/honojs/node-server",
+          "workflow": ".github/workflows/release.yml@refs/tags/v2.0.8",
+          "sourceCommit": "114c15efb38dabaf81af774ddb764409e3d156d8"
+        },
+        "advisories": []
+      }
+    },
+    "@types/node@22.20.1": {
+      "name": "@types/node",
+      "version": "22.20.1",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "high",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 0.08259444444444444,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "@types/node@26.1.1": {
+      "name": "@types/node",
+      "version": "26.1.1",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "high",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 0.34490027777777776,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "@types/react-dom@18.3.5": {
+      "name": "@types/react-dom",
+      "version": "18.3.5",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 13779.980648333334,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "@types/react-dom@19.2.3": {
+      "name": "@types/react-dom",
+      "version": "19.2.3",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 5714.513569444444,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "@types/react@18.3.18": {
+      "name": "@types/react",
+      "version": "18.3.18",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 13565.393266388888,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "@types/react@19.2.17": {
+      "name": "@types/react",
+      "version": "19.2.17",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 778.9676894444444,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "@vitejs/plugin-react@4.3.4": {
+      "name": "@vitejs/plugin-react",
+      "version": "4.3.4",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "high",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 14131.818087777778,
+        "installScripts": {
+          "prepublishOnly": "npm run build"
+        },
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "@vitejs/plugin-react@6.0.3": {
+      "name": "@vitejs/plugin-react",
+      "version": "6.0.3",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "high",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 356.95381166666664,
+        "installScripts": {
+          "prepublishOnly": "npm run build"
+        },
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/vitejs/vite-plugin-react",
+          "workflow": ".github/workflows/publish.yml@refs/tags/plugin-react@6.0.3",
+          "sourceCommit": "640fd358a0e82393acfce4e92e19a6ac6e1641a7"
+        },
+        "advisories": []
+      }
+    },
+    "@vouchjs/vouch@0.5.0": {
+      "name": "@vouchjs/vouch",
+      "version": "0.5.0",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "high",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 599.4136830555556,
+        "installScripts": {
+          "prepublishOnly": "npm test"
+        },
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "ai@4.3.19": {
+      "name": "ai",
+      "version": "4.3.19",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 8591.38666861111,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": [
+          {
+            "id": "1111095",
+            "severity": "low"
+          }
+        ]
+      }
+    },
+    "ai@7.0.17": {
+      "name": "ai",
+      "version": "7.0.17",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "high",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 7.37865,
+        "installScripts": false,
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/vercel/ai",
+          "workflow": ".github/workflows/release.yml@refs/heads/main",
+          "sourceCommit": "77185198561d3d08de906b7edad6d434370b1217"
+        },
+        "advisories": []
+      }
+    },
+    "hono@4.10.7": {
+      "name": "hono",
+      "version": "4.10.7",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 5371.208873611111,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": [
+          {
+            "id": "1112134",
+            "severity": "high"
+          },
+          {
+            "id": "1112135",
+            "severity": "high"
+          },
+          {
+            "id": "1112644",
+            "severity": "moderate"
+          },
+          {
+            "id": "1112677",
+            "severity": "moderate"
+          },
+          {
+            "id": "1112678",
+            "severity": "moderate"
+          },
+          {
+            "id": "1112911",
+            "severity": "moderate"
+          },
+          {
+            "id": "1113311",
+            "severity": "low"
+          },
+          {
+            "id": "1114004",
+            "severity": "moderate"
+          },
+          {
+            "id": "1114005",
+            "severity": "moderate"
+          },
+          {
+            "id": "1114006",
+            "severity": "high"
+          },
+          {
+            "id": "1114341",
+            "severity": "moderate"
+          },
+          {
+            "id": "1116244",
+            "severity": "moderate"
+          },
+          {
+            "id": "1116277",
+            "severity": "moderate"
+          },
+          {
+            "id": "1116279",
+            "severity": "moderate"
+          },
+          {
+            "id": "1116280",
+            "severity": "moderate"
+          },
+          {
+            "id": "1117087",
+            "severity": "moderate"
+          },
+          {
+            "id": "1117915",
+            "severity": "moderate"
+          },
+          {
+            "id": "1118963",
+            "severity": "low"
+          },
+          {
+            "id": "1118964",
+            "severity": "moderate"
+          },
+          {
+            "id": "1118982",
+            "severity": "moderate"
+          },
+          {
+            "id": "1118983",
+            "severity": "moderate"
+          },
+          {
+            "id": "1120082",
+            "severity": "moderate"
+          },
+          {
+            "id": "1120083",
+            "severity": "moderate"
+          },
+          {
+            "id": "1120084",
+            "severity": "moderate"
+          },
+          {
+            "id": "1120085",
+            "severity": "moderate"
+          },
+          {
+            "id": "1120910",
+            "severity": "moderate"
+          },
+          {
+            "id": "1120911",
+            "severity": "moderate"
+          },
+          {
+            "id": "1120913",
+            "severity": "high"
+          },
+          {
+            "id": "1120921",
+            "severity": "moderate"
+          },
+          {
+            "id": "1120922",
+            "severity": "moderate"
+          },
+          {
+            "id": "1121418",
+            "severity": "moderate"
+          }
+        ]
+      }
+    },
+    "hono@4.12.28": {
+      "name": "hono",
+      "version": "4.12.28",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "medium",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 45.012233888888886,
+        "installScripts": false,
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/honojs/hono",
+          "workflow": ".github/workflows/release.yml@refs/tags/v4.12.28",
+          "sourceCommit": "626b185d0e80fa1c2a3cc1a8945afd0df6aaf3ec"
+        },
+        "advisories": []
+      }
+    },
+    "react-dom@18.3.1": {
+      "name": "react-dom",
+      "version": "18.3.1",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 19262.17083638889,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "react-dom@19.2.7": {
+      "name": "react-dom",
+      "version": "19.2.7",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 877.1238711111112,
+        "installScripts": false,
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/facebook/react",
+          "workflow": ".github/workflows/runtime_release_from_ci.yml@refs/heads/releases/19.2.x",
+          "sourceCommit": "6117d7cca4906492c51fe6a03381e35adfd86e7d"
+        },
+        "advisories": []
+      }
+    },
+    "react@18.3.1": {
+      "name": "react",
+      "version": "18.3.1",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 19262.17734611111,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "react@19.2.7": {
+      "name": "react",
+      "version": "19.2.7",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 877.1277919444444,
+        "installScripts": false,
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/facebook/react",
+          "workflow": ".github/workflows/runtime_release_from_ci.yml@refs/heads/releases/19.2.x",
+          "sourceCommit": "6117d7cca4906492c51fe6a03381e35adfd86e7d"
+        },
+        "advisories": []
+      }
+    },
+    "tsx@4.20.6": {
+      "name": "tsx",
+      "version": "4.20.6",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 6845.7073725,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "tsx@4.23.0": {
+      "name": "tsx",
+      "version": "4.23.0",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "medium",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 112.72283916666666,
+        "installScripts": false,
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/privatenumber/tsx",
+          "workflow": ".github/workflows/release.yml@refs/heads/master",
+          "sourceCommit": "1dfad376d8fd8bf63b2b39d62797acb2e7ca173a"
+        },
+        "advisories": []
+      }
+    },
+    "typescript@5.9.3": {
+      "name": "typescript",
+      "version": "5.9.3",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 6729.557266111111,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "typescript@6.0.3": {
+      "name": "typescript",
+      "version": "6.0.3",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 1975.5001302777778,
+        "installScripts": false,
+        "provenance": {
+          "attested": false
+        },
+        "advisories": []
+      }
+    },
+    "vite@5.4.21": {
+      "name": "vite",
+      "version": "5.4.21",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 6265.3502575,
+        "installScripts": false,
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/vitejs/vite",
+          "workflow": ".github/workflows/publish.yml@refs/tags/v5.4.21",
+          "sourceCommit": "adce3c22c64cc9d44cc8f45cc92b543e3e4bf385"
+        },
+        "advisories": [
+          {
+            "id": "1116229",
+            "severity": "moderate"
+          },
+          {
+            "id": "1120784",
+            "severity": "moderate"
+          },
+          {
+            "id": "1120789",
+            "severity": "high"
+          }
+        ]
+      }
+    },
+    "vite@8.1.3": {
+      "name": "vite",
+      "version": "8.1.3",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "medium",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 146.39028805555554,
+        "installScripts": false,
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/vitejs/vite",
+          "workflow": ".github/workflows/publish.yml@refs/tags/v8.1.3",
+          "sourceCommit": "578ffb80d46940f3b99cd96ed609f8b3a0ac5ede"
+        },
+        "advisories": []
+      }
+    },
+    "vitest@2.1.9": {
+      "name": "vitest",
+      "version": "2.1.9",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 12473.140086944444,
+        "installScripts": false,
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/vitest-dev/vitest",
+          "workflow": ".github/workflows/publish.yml@refs/tags/v2.1.9",
+          "sourceCommit": "c9e59a089d94642eea29a43f2ee1986a5afb99c6"
+        },
+        "advisories": [
+          {
+            "id": "1120126",
+            "severity": "critical"
+          }
+        ]
+      }
+    },
+    "vitest@4.1.10": {
+      "name": "vitest",
+      "version": "4.1.10",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "medium",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 48.396025,
+        "installScripts": false,
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/vitest-dev/vitest",
+          "workflow": ".github/workflows/publish.yml@refs/heads/v4",
+          "sourceCommit": "db616d227b6e0cb07a94f5d1bba262ee95db7e46"
+        },
+        "advisories": []
+      }
+    },
+    "zod@3.25.76": {
+      "name": "zod",
+      "version": "3.25.76",
+      "addedAt": "2026-07-08T06:53:04.942Z",
+      "risk": "low",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 8757.712849444444,
+        "installScripts": false,
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/colinhacks/zod",
+          "workflow": ".github/workflows/release.yml@refs/heads/main",
+          "sourceCommit": "50606616c0d291caf3210a7521da51271b918333"
+        },
+        "advisories": []
+      }
+    },
+    "zod@4.4.3": {
+      "name": "zod",
+      "version": "4.4.3",
+      "addedAt": "2026-07-08T07:08:28.374Z",
+      "risk": "high",
+      "reason": "adopted: pre-existing dependency",
+      "addedBy": "Jan Pfajfr <jan.pfajfr@gmail.com>",
+      "checks": {
+        "ageHours": 1560.0298763888889,
+        "installScripts": {
+          "prepublishOnly": "tsx ../../scripts/check-versions.ts"
+        },
+        "provenance": {
+          "attested": true,
+          "sourceRepo": "https://github.com/colinhacks/zod",
+          "workflow": ".github/workflows/release.yml@refs/heads/main",
+          "sourceCommit": "f3c9ec03ba7a28ae72d25cc295f38674bee0f559"
+        },
+        "advisories": []
+      }
+    }
+  }
+}
